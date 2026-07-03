@@ -1,0 +1,11 @@
+{
+    "Донцова": {
+        "mean_cosine": 0.001808847733750923,
+        "std_cosine": 0.3541997919953178,
+        "mean_distance": 0.998191152266249,
+        "std_distance": 0.3541997919953178,
+        "diameter": 1.8855951910840878,
+        "mean_distance_to_centroid": 0.9288643218081328,
+        "max_distance_to_centroid": 1.675803504099675
+    }
+}

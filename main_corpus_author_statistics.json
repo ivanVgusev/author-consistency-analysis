@@ -1,0 +1,92 @@
+{
+    "Достоевский": {
+        "mean_cosine": 0.677638680437774,
+        "std_cosine": 0.20619925652916757,
+        "mean_distance": 0.32236131956222625,
+        "std_distance": 0.20619925652916757,
+        "diameter": 0.892409551522557,
+        "mean_distance_to_centroid": 0.163860397376577,
+        "max_distance_to_centroid": 0.5110861208018722
+    },
+    "Куприн": {
+        "mean_cosine": 0.45540448177418885,
+        "std_cosine": 0.211359528670129,
+        "mean_distance": 0.5445955182258111,
+        "std_distance": 0.211359528670129,
+        "diameter": 0.8376845241481796,
+        "mean_distance_to_centroid": 0.2487852601157569,
+        "max_distance_to_centroid": 0.5083716983863363
+    },
+    "Солженицын": {
+        "mean_cosine": 0.4756704545704968,
+        "std_cosine": 0.08981028718198857,
+        "mean_distance": 0.5243295454295033,
+        "std_distance": 0.08981028718198857,
+        "diameter": 0.6205184767559753,
+        "mean_distance_to_centroid": 0.22105658682554302,
+        "max_distance_to_centroid": 0.2483866323913385
+    },
+    "Булгаков": {
+        "mean_cosine": 0.5393673996299349,
+        "std_cosine": 0.14950182972944034,
+        "mean_distance": 0.46063260037006515,
+        "std_distance": 0.14950182972944034,
+        "diameter": 0.6715443755268207,
+        "mean_distance_to_centroid": 0.2053340829606772,
+        "max_distance_to_centroid": 0.3380978817886584
+    },
+    "Набоков": {
+        "mean_cosine": 0.6037842393602214,
+        "std_cosine": 0.1772614947493569,
+        "mean_distance": 0.39621576063977854,
+        "std_distance": 0.1772614947493569,
+        "diameter": 0.8395593195419291,
+        "mean_distance_to_centroid": 0.19513466171996108,
+        "max_distance_to_centroid": 0.33920393874462207
+    },
+    "Платонов": {
+        "mean_cosine": 0.51419294661616,
+        "std_cosine": 0.20901531523515832,
+        "mean_distance": 0.48580705338384,
+        "std_distance": 0.20901531523515832,
+        "diameter": 1.0759949857136863,
+        "mean_distance_to_centroid": 0.24176598052504933,
+        "max_distance_to_centroid": 0.3915050994410568
+    },
+    "Толстой": {
+        "mean_cosine": 0.40746892801218043,
+        "std_cosine": 0.22574337329253238,
+        "mean_distance": 0.5925310719878195,
+        "std_distance": 0.22574337329253238,
+        "diameter": 1.222802309192627,
+        "mean_distance_to_centroid": 0.32691141649704625,
+        "max_distance_to_centroid": 0.6140007884597196
+    },
+    "Пелевин": {
+        "mean_cosine": 0.49742305637747575,
+        "std_cosine": 0.24529877619725082,
+        "mean_distance": 0.5025769436225243,
+        "std_distance": 0.24529877619725082,
+        "diameter": 1.0951184412836439,
+        "mean_distance_to_centroid": 0.27712248370930637,
+        "max_distance_to_centroid": 0.6810274624463315
+    },
+    "Тургенев": {
+        "mean_cosine": 0.532566553999124,
+        "std_cosine": 0.14472403650203522,
+        "mean_distance": 0.467433446000876,
+        "std_distance": 0.14472403650203522,
+        "diameter": 0.7398794361898537,
+        "mean_distance_to_centroid": 0.21867284167731402,
+        "max_distance_to_centroid": 0.3401819206187636
+    },
+    "Шолохов": {
+        "mean_cosine": 0.6049556910566836,
+        "std_cosine": 0.2595427936767823,
+        "mean_distance": 0.3950443089433165,
+        "std_distance": 0.2595427936767823,
+        "diameter": 0.859936856262441,
+        "mean_distance_to_centroid": 0.18097838293858012,
+        "max_distance_to_centroid": 0.45409432604896593
+    }
+}
