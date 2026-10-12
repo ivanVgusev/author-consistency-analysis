@@ -1,0 +1,20 @@
+# корпусы
+dontsova/
+dontsova_not_used/
+literature/
+literature_not_used/
+
+# питон/проект
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ipynb_checkpoints/
+
+.DS_Store
+
+# черновики
+PLAN.md
+plan.md
+paper.md
+README.md
